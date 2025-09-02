@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Início - Meu Site</title>
+  <title>Início - Frontend Site</title>
   <link rel="stylesheet" href="css/style.css">
   <script defer src="js/script.js"></script>
 </head>
 <body>
+  <!-- Navbar -->
   <header>
     <nav>
-      <a href="index.html" class="logo">Meu Site</a>
-      <ul class="menu">
+      <div class="logo">Frontend</div>
+      <ul class="nav-links">
         <li><a href="index.html" class="active">Início</a></li>
         <li><a href="about.html">Sobre</a></li>
         <li><a href="services.html">Serviços</a></li>
@@ -20,13 +21,31 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Bem-vindo ao meu site!</h1>
-    <p>Esta é a página inicial.</p>
-  </main>
+  <!-- Hero / Banner -->
+  <section class="hero hero-small">
+    <h1>Bem-vindo ao Frontend Site</h1>
+    <p>Base sólida em HTML, CSS e JavaScript puro — evolutivo para integrar backend e banco depois.</p>
+  </section>
 
+  <!-- Features / Cards -->
+  <section class="features">
+    <div class="feature-card">
+      <h3>Performance</h3>
+      <p>Layout leve, responsivo e otimizado.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Modularidade</h3>
+      <p>Código organizado e fácil de expandir.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Pronto para o Back</h3>
+      <p>Preparado para integrar APIs, login e banco de dados.</p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
   <footer>
-    <p>&copy; 2025 Meu Site. Todos os direitos reservados.</p>
+    <p>&copy; 2025 Frontend Site. Todos os direitos reservados.</p>
   </footer>
 </body>
 </html>

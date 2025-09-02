@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato - Meu Site</title>
+  <title>Contato - Frontend Site</title>
   <link rel="stylesheet" href="css/style.css">
   <script defer src="js/script.js"></script>
 </head>
 <body>
+  <!-- Navbar -->
   <header>
     <nav>
-      <a href="index.html" class="logo">Meu Site</a>
-      <ul class="menu">
+      <div class="logo">Frontend</div>
+      <ul class="nav-links">
         <li><a href="index.html">Início</a></li>
         <li><a href="about.html">Sobre</a></li>
         <li><a href="services.html">Serviços</a></li>
@@ -20,24 +21,32 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Entre em contato</h1>
-    <form>
-      <label>Nome:</label>
-      <input type="text" name="nome" required>
+  <!-- Hero / Título -->
+  <section class="hero hero-small">
+    <h1>Fale Conosco</h1>
+    <p>Preencha o formulário e entraremos em contato em breve.</p>
+  </section>
 
-      <label>Email:</label>
-      <input type="email" name="email" required>
+  <!-- Formulário -->
+  <main class="container contact-form">
+    <form id="contactForm">
+      <label for="name">Nome:</label>
+      <input type="text" id="name" name="name" required placeholder="Seu nome">
 
-      <label>Mensagem:</label>
-      <textarea name="mensagem" required></textarea>
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required placeholder="email@exemplo.com">
 
-      <button type="submit">Enviar</button>
+      <label for="message">Mensagem:</label>
+      <textarea id="message" name="message" required placeholder="Escreva sua mensagem"></textarea>
+
+      <button type="submit" class="btn btn-primary">Enviar</button>
+      <p class="form-feedback" id="formFeedback"></p>
     </form>
   </main>
 
+  <!-- Rodapé -->
   <footer>
-    <p>&copy; 2025 Meu Site. Todos os direitos reservados.</p>
+    <p>&copy; 2025 Frontend Site. Todos os direitos reservados.</p>
   </footer>
 </body>
 </html>
